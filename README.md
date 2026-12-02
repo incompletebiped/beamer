@@ -1,5 +1,6 @@
 <p align="center"><img src="Beamer.svg" width="96" height="96" alt=""></p>
 <h1 align="center">Beamer</h1>
+<p align="center"><img src="docs/media/cover.png" alt="Beamer: one keyboard and mouse for Macs, Windows PCs and Linux machines on the same network"></p>
 <p align="center">One keyboard and one mouse or trackpad for Macs, Windows PCs and Linux machines on the same network, in either direction.</p>
 <p align="center">
   <a href="https://github.com/kalkman-code/beamer/releases/latest"><img src="https://img.shields.io/github/v/release/kalkman-code/beamer" alt="Latest release"></a>
